@@ -112,6 +112,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0013-roman-to-integer](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0128-longest-consecutive-sequence](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0128-longest-consecutive-sequence) |
+| [0142-linked-list-cycle-ii](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0142-linked-list-cycle-ii) |
 | [0205-isomorphic-strings](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0205-isomorphic-strings) |
 | [0451-sort-characters-by-frequency](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0560-subarray-sum-equals-k) |
@@ -143,6 +144,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0015-3sum](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0031-next-permutation) |
+| [0142-linked-list-cycle-ii](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0142-linked-list-cycle-ii) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0876-middle-of-the-linked-list](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0876-middle-of-the-linked-list) |
 ## Tree
@@ -296,6 +298,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0024-swap-nodes-in-pairs) |
+| [0142-linked-list-cycle-ii](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0142-linked-list-cycle-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0876-middle-of-the-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Recursion
@@ -381,4 +384,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | ------- |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [1527-patients-with-a-condition](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/1527-patients-with-a-condition) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0142-linked-list-cycle-ii](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
