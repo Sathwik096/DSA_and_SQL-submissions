@@ -76,6 +76,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0031-next-permutation) |
@@ -141,6 +142,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0031-next-permutation) |
@@ -290,6 +292,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0011-container-with-most-water) |
 | [0678-valid-parenthesis-string](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
