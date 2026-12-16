@@ -219,6 +219,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0232-implement-queue-using-stacks](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0232-implement-queue-using-stacks) |
 | [0678-valid-parenthesis-string](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0856-score-of-parentheses) |
+| [0901-online-stock-span](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/1021-remove-outermost-parentheses) |
@@ -227,6 +228,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Monotonic Stack
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0901-online-stock-span) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Dynamic Programming
 |  |
@@ -420,9 +422,14 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0232-implement-queue-using-stacks) |
+| [0901-online-stock-span](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0901-online-stock-span) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0232-implement-queue-using-stacks) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
