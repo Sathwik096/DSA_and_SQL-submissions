@@ -95,6 +95,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0216-combination-sum-iii](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0216-combination-sum-iii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0496-next-greater-element-i](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0560-subarray-sum-equals-k) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -119,6 +120,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0146-lru-cache](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0146-lru-cache) |
 | [0205-isomorphic-strings](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0205-isomorphic-strings) |
 | [0451-sort-characters-by-frequency](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0451-sort-characters-by-frequency) |
+| [0496-next-greater-element-i](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -219,6 +221,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0094-binary-tree-inorder-traversal](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0225-implement-stack-using-queues](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0232-implement-queue-using-stacks) |
+| [0496-next-greater-element-i](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0856-score-of-parentheses) |
 | [0901-online-stock-span](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0901-online-stock-span) |
@@ -231,6 +234,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0496-next-greater-element-i) |
 | [0901-online-stock-span](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0901-online-stock-span) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [2104-sum-of-subarray-ranges](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/2104-sum-of-subarray-ranges) |
