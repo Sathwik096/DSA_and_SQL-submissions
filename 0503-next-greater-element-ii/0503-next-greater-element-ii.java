@@ -1,18 +1,20 @@
 class Solution {
     public int[] nextGreaterElements(int[] nums) {
+        Deque<Integer> st = new ArrayDeque<>();
         int[] res = new int[nums.length];
-        for(int i = 0 ; i < nums.length ; i++){
-            int j;
-            for(j = i+1 ; j < (i + nums.length) ; j++){
-                int ind = j % nums.length;
-                if(nums[ind] > nums[i]){
-                    res[i] = nums[ind];
-                    break;
-                }
+        int n = nums.length;
+        for(int i = (2*n-1) ; i>=0 ; i--){
+            int ind = i%n;
+            while(!st.isEmpty() && st.peek() <= nums[ind])
+                st.pop();
+            if(ind < nums.length){
+                if(st.isEmpty())
+                    res[ind] = -1;
+                else
+                    res[ind] = st.peek();
             }
-            if(j == (i + nums.length))
-                res[i] = -1;
-        }   
+            st.push(nums[ind]);
+        }
         return res;
     }
 }
