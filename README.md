@@ -98,6 +98,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0496-next-greater-element-i](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0560-subarray-sum-equals-k) |
+| [0735-asteroid-collision](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0735-asteroid-collision) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -225,6 +226,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0496-next-greater-element-i](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0678-valid-parenthesis-string) |
+| [0735-asteroid-collision](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0735-asteroid-collision) |
 | [0856-score-of-parentheses](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0856-score-of-parentheses) |
 | [0901-online-stock-span](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -367,6 +369,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | ------- |
 | [0054-spiral-matrix](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0059-spiral-matrix-ii) |
+| [0735-asteroid-collision](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0735-asteroid-collision) |
 | [3360-stone-removal-game](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/3360-stone-removal-game) |
 | [3379-transformed-array](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/3379-transformed-array) |
 ## Enumeration
