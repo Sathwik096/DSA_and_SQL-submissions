@@ -224,6 +224,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0094-binary-tree-inorder-traversal](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0225-implement-stack-using-queues](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0232-implement-queue-using-stacks) |
+| [0402-remove-k-digits](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0678-valid-parenthesis-string) |
@@ -240,6 +241,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0503-next-greater-element-ii) |
 | [0901-online-stock-span](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0901-online-stock-span) |
@@ -277,6 +279,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0032-longest-valid-parentheses](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0032-longest-valid-parentheses) |
 | [0205-isomorphic-strings](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0205-isomorphic-strings) |
 | [0301-remove-invalid-parentheses](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0301-remove-invalid-parentheses) |
+| [0402-remove-k-digits](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0402-remove-k-digits) |
 | [0451-sort-characters-by-frequency](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0451-sort-characters-by-frequency) |
 | [0678-valid-parenthesis-string](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0678-valid-parenthesis-string) |
 | [0796-rotate-string](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0796-rotate-string) |
@@ -319,6 +322,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0011-container-with-most-water) |
+| [0402-remove-k-digits](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Sathwik096/DSA_and_SQL-submissions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
